@@ -1,0 +1,3 @@
+Arithmetic_Implementation,Clock_Cycles_per_Loop_Iteration,Word_Width_Bits,Core_Clock_MHz,Hardware_Unit
+Floating-Point (float32),40,32,200,Hardware FPU32 + TMU
+Fixed-Point (IQ24),65,32,200,Software LUT Interpolation

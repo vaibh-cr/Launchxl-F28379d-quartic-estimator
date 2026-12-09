@@ -1,0 +1,4 @@
+Test_Case,Input_Frequency_Hz,Sampling_Rate_Hz,FFT_Size,Raw_FFT_Peak_Bin_Hz,Quartic_Estimate_Hz,Raw_Bin_Error_Hz,Residual_Error_Hz
+Hardware_Capture_20kHz,20000.0,200000,1024,19921.9,20000.61,-78.7,0.61
+Hardware_Capture_30kHz,30000.0,200000,1024,30078.1,30000.92,77.2,0.92
+Manuscript_Fig4_99kHz,99000.0,200000,1024,99023.4,99003.07,20.4,3.07

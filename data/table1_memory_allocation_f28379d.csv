@@ -1,0 +1,8 @@
+Data_Structure,Data_Type,Elements,Words_16bit,Target_Memory_Section,Notes
+adcBufA/B,Uint16,2 x 1024,2048,RAMGS_LARGE,Ping-pong ADC acquisition buffers
+twiddle_re/im,float32,2 x 512,2048,RAMGS_LARGE,Precomputed Radix-2 FFT twiddle tables
+hanning_window,float32,1024,2048,RAMGS_LARGE,Allocated window coefficient table
+fftBuf,complex_t,1024,4096,RAMGS_LARGE,In-place single-precision complex FFT array
+Total_Static_Data,Mixed,N/A,10240,RAMGS_LARGE,62.5% of 16384-word RAMGS_LARGE block
+Dynamic_Heap,N/A,N/A,0,RAMLS5,Zero heap via scalar accumulators
+Refinement_Exec,.TI.ramfunc,N/A,N/A,RAMLS0 (0-WS),Zero-wait-state execution at 200 MHz

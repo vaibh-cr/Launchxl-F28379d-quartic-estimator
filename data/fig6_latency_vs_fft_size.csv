@@ -1,0 +1,5 @@
+FFT_Size_N,FFT_Cycles,FFT_Latency_us,Refinement_U1_Cycles,Refinement_U1_Latency_us,Refinement_U4_Cycles,Refinement_U4_Latency_us,Frame_Interval_ms_at_200kHz
+128,2688,13.440,5120,25.600,1280,6.400,0.640
+256,6144,30.720,10240,51.200,2560,12.800,1.280
+512,13824,69.120,20480,102.400,5120,25.600,2.560
+1024,30720,153.600,40960,204.800,10240,51.200,5.120

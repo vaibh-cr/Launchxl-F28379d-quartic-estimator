@@ -1,0 +1,6 @@
+Undersampling_Factor_U,Refinement_Samples_N_div_U,MonteCarlo_RMSE_Hz,Refinement_Latency_us_at_N1024
+1,1024,2.340547,204.800
+2,512,3.353994,102.400
+4,256,4.768517,51.200
+8,128,6.470853,25.600
+16,64,9.823349,12.800
